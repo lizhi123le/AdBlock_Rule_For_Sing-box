@@ -1,4 +1,5 @@
 {
+  "version": 1,
   "rules": [
     {
       "domain": [
@@ -622131,6 +622132,7 @@
         "puwit4xq0em4vpo4.net.daraz.com",
         "puzfylfigsk236a2.net.daraz.com",
         "puzzle.spiriteq.com",
+        "pv-track.venatus.com",
         "pv.95bvt11mgwlw1lz8b.cyou",
         "pv.datacaciques.com",
         "pv.hd.sohu.com",
@@ -748296,6 +748298,5 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ],
-  "version": 1
+  ]
 }
