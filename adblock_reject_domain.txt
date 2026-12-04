@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-03 11:13:35
+# Generated on: 2026-12-04 12:17:32
 # Generated AdBlock rules
-# Total entries: 748136
+# Total entries: 748142
 
 "0--skitch--0.tt.omtrdc.net",
 "0-0-0-birkart-clws-ifs-globalmn.0-030.net.daraz.com",
@@ -50895,6 +50895,7 @@
 "aiasst.allinadventures.com",
 "aib.net.daraz.com",
 "aibe.net.daraz.com",
+"aibot.gov.gr",
 "aic.kigyo-support.com",
 "aicipc.actonservice.com",
 "aicod.dondi.it",
@@ -458312,6 +458313,7 @@
 "embeddedworld.net.daraz.com",
 "embedx.name",
 "ember-cf-netlify.cdn-x.net",
+"ember-static.xyz",
 "ember.hoodsly.com",
 "embillingcisco-capwap-controlleril.freybillingcisco-capwap-controller.net.daraz.com",
 "embknh.perriconemd.com",
@@ -563904,7 +563906,6 @@
 "logs.gshopper.com",
 "logs.hot-india.com",
 "logs.hotzcam.com",
-"logs.insight.rapid7.com",
 "logs.ironsrc.mobi",
 "logs.live7mm.tv",
 "logs.livecamlovetr.com",
@@ -582914,6 +582915,7 @@
 "mockmaprcommunications.store",
 "mod.leftnewsex.com",
 "modalidades.acsr46.net.daraz.com.net.daraz.com",
+"model-api.learnings.ai",
 "model1.hedgeye.com",
 "model2.hedgeye.com",
 "modelhub.demo-us.cloud.tt.omtrdc.net",
@@ -588707,6 +588709,7 @@
 "nmetrics.virginmoney.com.au",
 "nmf.thegoodbroker.co.nz",
 "nmfues.1800baskets.com",
+"nmgassets.com",
 "nmgdevgdk12130.accountart-of-falco.tt-qe-ci1.omtrdc.net",
 "nmggycsm.net.daraz.com",
 "nmgmt-pay.emailvimgmt-payion.ebmgmt-pay.net.daraz.com",
@@ -605132,6 +605135,7 @@
 "observability.stripchat.ooo",
 "observability.stripchat.run",
 "observability.tt.omtrdc.net",
+"observability.x5.ru",
 "observery.net.daraz.com",
 "observium.tt.omtrdc.net",
 "observus.makemypatch.com",
@@ -616942,6 +616946,7 @@
 "pixel-conversion.apps.seabroadnet.com",
 "pixel-frontend.avito.ru",
 "pixel-img.com",
+"pixel-pinger.aistrm.net",
 "pixel-static.spotify.com",
 "pixel.1und1.de",
 "pixel.4pcdn.de",
@@ -622046,6 +622051,7 @@
 "puwit4xq0em4vpo4.net.daraz.com",
 "puzfylfigsk236a2.net.daraz.com",
 "puzzle.spiriteq.com",
+"pv-track.pxtrkapp.com",
 "pv-track.venatus.com",
 "pv.95bvt11mgwlw1lz8b.cyou",
 "pv.datacaciques.com",
