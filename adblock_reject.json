@@ -1,5 +1,4 @@
 {
-  "version": 1,
   "rules": [
     {
       "domain": [
@@ -704737,6 +704736,7 @@
         "u.fordprotectplans.com",
         "u.getevo.ai",
         "u.getgoose.com",
+        "u.gh-proxy.com",
         "u.grow-talents.de",
         "u.ht-2.net.daraz.com",
         "u.ie.h24.news",
@@ -748156,5 +748156,6 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ]
+  ],
+  "version": 1
 }
