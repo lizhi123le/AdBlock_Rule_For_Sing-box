@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-07 18:00:51
+# Generated on: 2026-12-08 00:05:28
 # Generated AdBlock rules
-# Total entries: 748152
+# Total entries: 748154
 
 "0--skitch--0.tt.omtrdc.net",
 "0-0-0-birkart-clws-ifs-globalmn.0-030.net.daraz.com",
@@ -63977,6 +63977,7 @@
 "beacon.instantfapcams.com",
 "beacon.itmedia.jp",
 "beacon.kmi-us.com",
+"beacon.logging.zozo.com",
 "beacon.lycos.com",
 "beacon.myavlive.com",
 "beacon.nc-net.or.jp",
@@ -574035,6 +574036,7 @@
 "maticketge.lib-oa-1.net.daraz.com",
 "maticooads.com",
 "matisha.byn.app",
+"matk.temu.com",
 "matka.net.daraz.com",
 "matlasl-europewest.partner.net.daraz.com",
 "mato.clanto.cloud",
