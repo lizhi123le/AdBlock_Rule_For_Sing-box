@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-11 18:46:57
+# Generated on: 2026-12-12 04:40:52
 # Generated AdBlock rules
-# Total entries: 780019
+# Total entries: 780021
 
 "0--skitch--0.tt.omtrdc.net",
 "0-0-0-birkart-clws-ifs-globalmn.0-030.net.daraz.com",
@@ -492583,6 +492583,7 @@
 "events.drogariaveracruz.com.br",
 "events.drtuberlive.com",
 "events.dunnhumby.com",
+"events.easyterra.com",
 "events.edaville.com",
 "events.elementfleet.com",
 "events.elliemae.com",
@@ -614348,6 +614349,7 @@
 "moviesraja.net.daraz.com",
 "movil00-bootstrap.net.daraz.com",
 "movil9-sjc12-dr01.net.daraz.com",
+"mowell.tech",
 "moxiplayer-ss.checkoutera.com",
 "moxiplayer-ss.topashopo.com",
 "moxtra.actonservice.com",
