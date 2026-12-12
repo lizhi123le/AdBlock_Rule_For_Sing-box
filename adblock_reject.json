@@ -1,4 +1,5 @@
 {
+  "version": 1,
   "rules": [
     {
       "domain": [
@@ -650788,6 +650789,7 @@
         "prod.emailvision.panel.net.daraz.com",
         "prod.eulerian.io",
         "prod.event.mwm-asset-manager.mwmwebapis.com",
+        "prod.events.mwm-publishing-platform.mwmwebapis.com",
         "prod.happycustomer.io",
         "prod.hot-india.com",
         "prod.instantfapcams.com",
@@ -780025,6 +780027,5 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ],
-  "version": 1
+  ]
 }
