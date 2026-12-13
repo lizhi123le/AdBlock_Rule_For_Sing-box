@@ -1,4 +1,5 @@
 {
+  "version": 1,
   "rules": [
     {
       "domain": [
@@ -709636,6 +709637,7 @@
         "stats.crosshair.dev",
         "stats.cruisingpower.com",
         "stats.crunchtime.fun",
+        "stats.crustat.com",
         "stats.crypdit.com",
         "stats.cuddlers.co.za",
         "stats.curd.io",
@@ -780026,6 +780028,5 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ],
-  "version": 1
+  ]
 }
