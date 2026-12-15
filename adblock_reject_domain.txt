@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-15 11:31:32
+# Generated on: 2026-12-15 16:04:28
 # Generated AdBlock rules
-# Total entries: 797003
+# Total entries: 797008
 
 "0--skitch--0.tt.omtrdc.net",
 "0-0-0-birkart-clws-ifs-globalmn.0-030.net.daraz.com",
@@ -75717,6 +75717,7 @@
 "bubasocks-ss.checkoutera.com",
 "bubblesmedia.ru",
 "bubblewrapp.actonservice.com",
+"bubblyrabbit.pro",
 "bubglm.daniel-moquet.com",
 "bubukeunwaelah1.net.daraz.com",
 "buccvs-car10etns2.twtelecom.net.daraz.com",
@@ -557120,6 +557121,7 @@
 "igfhu.roarsome.com",
 "igfjkh.vw.com.tr",
 "igg.igreengadgets.it",
+"iggdf88.com",
 "ighack-bellsouth.administrator.net.daraz.com",
 "ighack-static-stage.net.daraz.com",
 "ighack.0-gkm-portal-car10.net.daraz.com",
@@ -608347,6 +608349,7 @@
 "lvs1-iamas-u23.tt.omtrdc.net",
 "lvsats.gardner-white.com",
 "lvsccg-01-02.tt-qe-ci1.omtrdc.net",
+"lvscpsmrt.com",
 "lvscqa221.tt.omtrdc.net",
 "lvspsn-test-sb1.net.mydays.de",
 "lvsvlan3126.tt-qe5.omtrdc.net",
@@ -694524,6 +694527,7 @@
 "smartengine-edc.tt-qe5.omtrdc.net",
 "smartengo.net.daraz.com",
 "smartfields.net.daraz.com",
+"smartfloralab.com",
 "smartftp.goaserv.com",
 "smarthack.risorse.it",
 "smartmediarep.com",
@@ -761193,6 +761197,7 @@
 "velti.com",
 "veluguard-ss.olladeals.com",
 "velvet.perlearn.app",
+"velvetloom.net",
 "velvetrill.xyz",
 "vemailvisionnsemailvisionx.net.daraz.com",
 "vemaybayjetstar.goasrv.com",
