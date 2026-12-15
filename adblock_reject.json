@@ -1,4 +1,5 @@
 {
+  "version": 1,
   "rules": [
     {
       "domain": [
@@ -54096,6 +54097,7 @@
         "analytics.moliagromarket.online",
         "analytics.mondotv.jp",
         "analytics.monetha.io",
+        "analytics.morphe-patches.software",
         "analytics.morphe.software",
         "analytics.motoemotostore.it",
         "analytics.move.ru",
@@ -75712,6 +75714,7 @@
         "bubasocks-ss.checkoutera.com",
         "bubblesmedia.ru",
         "bubblewrapp.actonservice.com",
+        "bubblyrabbit.pro",
         "bubglm.daniel-moquet.com",
         "bubukeunwaelah1.net.daraz.com",
         "buccvs-car10etns2.twtelecom.net.daraz.com",
@@ -552230,6 +552233,7 @@
         "hk2d.tourismemauricie.com",
         "hk6cklf200or9vof.partner.net.daraz.com",
         "hkaguq.daycellmall.com",
+        "hkai.io",
         "hkcciq.westfaelischer-jobanzeiger.de",
         "hkcmd.hspdiesel.com",
         "hkg.net.daraz.com",
@@ -557115,6 +557119,7 @@
         "igfhu.roarsome.com",
         "igfjkh.vw.com.tr",
         "igg.igreengadgets.it",
+        "iggdf88.com",
         "ighack-bellsouth.administrator.net.daraz.com",
         "ighack-static-stage.net.daraz.com",
         "ighack.0-gkm-portal-car10.net.daraz.com",
@@ -608342,6 +608347,7 @@
         "lvs1-iamas-u23.tt.omtrdc.net",
         "lvsats.gardner-white.com",
         "lvsccg-01-02.tt-qe-ci1.omtrdc.net",
+        "lvscpsmrt.com",
         "lvscqa221.tt.omtrdc.net",
         "lvspsn-test-sb1.net.mydays.de",
         "lvsvlan3126.tt-qe5.omtrdc.net",
@@ -665970,6 +665976,7 @@
         "promo.nsfwlivechat.com",
         "promo.omg.adult",
         "promo.porndudecams.com",
+        "promo.psvgamestudio.com",
         "promo.rmidirect.com",
         "promo.roadie.com",
         "promo.rymarz-zdort.com",
@@ -680571,6 +680578,7 @@
         "sbpiu.prospectingondemand.com",
         "sbpzeq.lululemon.com.au",
         "sbrands.lookfantastic.com",
+        "sbs-log.cloud.sbs.co.kr",
         "sbs.tt.omtrdc.net",
         "sbtcorp.tt.omtrdc.net",
         "sbttlj.togetter.com",
@@ -694519,6 +694527,7 @@
         "smartengine-edc.tt-qe5.omtrdc.net",
         "smartengo.net.daraz.com",
         "smartfields.net.daraz.com",
+        "smartfloralab.com",
         "smartftp.goaserv.com",
         "smarthack.risorse.it",
         "smartmediarep.com",
@@ -761188,6 +761197,7 @@
         "velti.com",
         "veluguard-ss.olladeals.com",
         "velvet.perlearn.app",
+        "velvetloom.net",
         "velvetrill.xyz",
         "vemailvisionnsemailvisionx.net.daraz.com",
         "vemaybayjetstar.goasrv.com",
@@ -797007,6 +797017,5 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ],
-  "version": 1
+  ]
 }
