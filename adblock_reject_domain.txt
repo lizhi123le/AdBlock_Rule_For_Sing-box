@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-15 16:04:28
+# Generated on: 2026-12-16 07:52:27
 # Generated AdBlock rules
-# Total entries: 797008
+# Total entries: 797012
 
 "0--skitch--0.tt.omtrdc.net",
 "0-0-0-birkart-clws-ifs-globalmn.0-030.net.daraz.com",
@@ -54101,6 +54101,7 @@
 "analytics.moliagromarket.online",
 "analytics.mondotv.jp",
 "analytics.monetha.io",
+"analytics.morphe-patches.software",
 "analytics.morphe.software",
 "analytics.motoemotostore.it",
 "analytics.move.ru",
@@ -552236,6 +552237,7 @@
 "hk2d.tourismemauricie.com",
 "hk6cklf200or9vof.partner.net.daraz.com",
 "hkaguq.daycellmall.com",
+"hkai.io",
 "hkcciq.westfaelischer-jobanzeiger.de",
 "hkcmd.hspdiesel.com",
 "hkg.net.daraz.com",
@@ -665978,6 +665980,7 @@
 "promo.nsfwlivechat.com",
 "promo.omg.adult",
 "promo.porndudecams.com",
+"promo.psvgamestudio.com",
 "promo.rmidirect.com",
 "promo.roadie.com",
 "promo.rymarz-zdort.com",
@@ -680579,6 +680582,7 @@
 "sbpiu.prospectingondemand.com",
 "sbpzeq.lululemon.com.au",
 "sbrands.lookfantastic.com",
+"sbs-log.cloud.sbs.co.kr",
 "sbs.tt.omtrdc.net",
 "sbtcorp.tt.omtrdc.net",
 "sbttlj.togetter.com",
