@@ -1,5 +1,4 @@
 {
-  "version": 1,
   "rules": [
     {
       "domain": [
@@ -75339,6 +75338,7 @@
         "brueggemann.myavlive.com",
         "bruenor.tt.omtrdc.net",
         "brugl.yerbamagic.com",
+        "bruisedpollution.com",
         "bruixo-bw.net.daraz.com",
         "brujula.carmemcarvalho.com",
         "brukbet-virus.tt.omtrdc.net",
@@ -751446,6 +751446,7 @@
         "truststagingstagegemchests.net.daraz.com",
         "trustsuite.goasrv.com",
         "truth.net.mydays.de",
+        "truthful-game.com",
         "truthjihad.go-static.info",
         "truthjustice.goasrv.com",
         "trve24.net.daraz.com",
@@ -797022,5 +797023,6 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ]
+  ],
+  "version": 1
 }
