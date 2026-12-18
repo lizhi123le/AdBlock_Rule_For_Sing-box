@@ -1,4 +1,5 @@
 {
+  "version": 1,
   "rules": [
     {
       "domain": [
@@ -46189,6 +46190,7 @@
         "abgku.onewillow.com",
         "abilbao.mg.abilbao.cl",
         "abilene.townsquaremedia.info",
+        "abimagecdn.com",
         "abjectionfreedpaying.com",
         "abjtuq.exoticca.com",
         "abkobh.chobirich.com",
@@ -110799,6 +110801,7 @@
         "d7e0371748d65086878fb76d27f791df.adminhosting.accountart-of-falco.tt-qe-ci1.omtrdc.net",
         "d7e1a8f7.tt-stage1.omtrdc.net",
         "d7efjiqzpe2m20r6.partner-pay.net.daraz.com",
+        "d7oc8z3lu6svo.cloudfront.net",
         "d7vkxeuhtgmy9ufz.net.daraz.com",
         "d80-209.tt.omtrdc.net",
         "d810.mysanantonio.com",
@@ -797045,6 +797048,5 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ],
-  "version": 1
+  ]
 }
