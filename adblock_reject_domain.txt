@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-18 16:50:00
+# Generated on: 2026-12-18 23:16:29
 # Generated AdBlock rules
-# Total entries: 797032
+# Total entries: 797043
 
 "0--skitch--0.tt.omtrdc.net",
 "0-0-0-birkart-clws-ifs-globalmn.0-030.net.daraz.com",
@@ -46194,6 +46194,7 @@
 "abgku.onewillow.com",
 "abilbao.mg.abilbao.cl",
 "abilene.townsquaremedia.info",
+"abimagecdn.com",
 "abjectionfreedpaying.com",
 "abjtuq.exoticca.com",
 "abkobh.chobirich.com",
@@ -56602,6 +56603,7 @@
 "api.falcaonegro.com.br",
 "api.faleidemaiselesumiu.com.br",
 "api.fantomeparis.com",
+"api.fanzz.tech",
 "api.farmaciaartesanal.com",
 "api.farmalabeonline.com.br",
 "api.farmarte.com",
@@ -75151,6 +75153,7 @@
 "bricksbrands.net.daraz.com",
 "bridge-brookscole-store.tt.omtrdc.net",
 "bridge.amoni.app",
+"bridge.beteen.tech",
 "bridge.blinto.de",
 "bridge.blinto.se",
 "bridge.bondsescaperoom.com",
@@ -110802,6 +110805,7 @@
 "d7e0371748d65086878fb76d27f791df.adminhosting.accountart-of-falco.tt-qe-ci1.omtrdc.net",
 "d7e1a8f7.tt-stage1.omtrdc.net",
 "d7efjiqzpe2m20r6.partner-pay.net.daraz.com",
+"d7oc8z3lu6svo.cloudfront.net",
 "d7vkxeuhtgmy9ufz.net.daraz.com",
 "d80-209.tt.omtrdc.net",
 "d810.mysanantonio.com",
@@ -551185,6 +551189,7 @@
 "hermanstagegemchests.net.daraz.com",
 "hermes-006-zigzagstr.net.daraz.com",
 "hermes-allseason.development.net.daraz.com",
+"hermes-api.learnings.ai",
 "hermes-api.net.mydays.de",
 "hermes-betalib-ln-2.net.daraz.com",
 "hermes-capwap-v2.net.daraz.com",
@@ -584746,7 +584751,6 @@
 "lkjtdydert.deutsche-seniorenbetreuung.de",
 "lkkqmp.partners-finances.pt",
 "lkksdgme.homeratessaver.com",
-"lklfwu-inapps.appsflyersdk.com",
 "lkluoz.saraceniwines.com",
 "lklzo.demandflow.ai",
 "lkmaev.footway.ie",
@@ -614262,6 +614266,7 @@
 "manahkgement-application-sprinhkg.net.daraz.com",
 "manalyticshub.com",
 "manamanagee.lib-oa-1.net.daraz.com",
+"manartrol.online",
 "manatee.wemaketechsimple.com",
 "manaus.ondec.com.br",
 "manaus2026.ondec.com.br",
@@ -649605,6 +649610,7 @@
 "nuxciws1gtv975q6.lib-oa-2.net.daraz.com",
 "nuxmih.kamada.co.jp",
 "nuyibu.pieper.de",
+"nuyila-nvp.maraz.tech",
 "nuyujp.barstoolsports.com",
 "nv.camys.com.br",
 "nv.mtcshop.com.br",
@@ -649637,6 +649643,7 @@
 "nvpkmr.haregi.com",
 "nvren.go-static.info",
 "nvrmd.novaramedia.com",
+"nvskydaro.run",
 "nvumcv.standoil.kr",
 "nvuwpi.jelmoli-shop.ch",
 "nvykxp.mystays.com",
@@ -651835,6 +651842,7 @@
 "ontarioteacherspensi.tt.omtrdc.net",
 "onthe.io",
 "ontj.com",
+"ontontors.com",
 "ontxgr.hofer-reisen.at",
 "onupnu.edreams.com.au",
 "onvaqv6eacxlpsg-c.adkplan.fr",
@@ -660529,6 +660537,7 @@
 "pavia.go-static.info",
 "paview1.myavlive.com",
 "pavilion-competition.goasrv.com",
+"pavirobe.run",
 "pavirtualtnevirtual.net.daraz.com",
 "paviviotechtneviviotech.net.daraz.com",
 "pavlosgtm.stape.qa",
@@ -673670,6 +673679,7 @@
 "res.t18.fr",
 "res.verdettobonus.it",
 "res.victoriawagerledger.com",
+"res.xmoky.tech",
 "res23.net.daraz.com",
 "res32i.pick.net.daraz.com",
 "res3arketingicted-r-ht-2.net.daraz.com",
@@ -700020,6 +700030,7 @@
 "soap.bubbleroom.no",
 "soap.bubbleroom.se",
 "soaphub.share.ntv.io",
+"sober.hely.tech",
 "soccajoeys.actonservice.com",
 "soccernet.lilkickers.com",
 "socdm.com",
