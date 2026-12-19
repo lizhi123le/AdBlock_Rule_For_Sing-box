@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-19 21:40:14
+# Generated on: 2026-12-19 23:35:43
 # Generated AdBlock rules
-# Total entries: 797047
+# Total entries: 797049
 
 "0--skitch--0.tt.omtrdc.net",
 "0-0-0-birkart-clws-ifs-globalmn.0-030.net.daraz.com",
@@ -654790,6 +654790,7 @@
 "paforoner.net.daraz.com",
 "paforosner-alpha.net.daraz.com",
 "pag.net.daraz.com",
+"pagazqoxgn.de",
 "page-aejp.nagase-foods.com",
 "page-aejp.nagase.co.jp",
 "page-aejp.nagase.com",
@@ -676901,6 +676902,7 @@
 "rubolite.ems-dental.com",
 "rubrikinc.tt.omtrdc.net",
 "rudder-server-prd.arena.im",
+"rude-movie.com",
 "rudimentarytheoreticalrome.com",
 "rudr-events.joybird.com",
 "ruefll.kahi.co.kr",
