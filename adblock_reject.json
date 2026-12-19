@@ -1,5 +1,4 @@
 {
-  "version": 1,
   "rules": [
     {
       "domain": [
@@ -632904,6 +632903,7 @@
         "neywpc.urban-drinks.de",
         "nf.baganimellowy.click",
         "nf.brunswickturf.co.uk",
+        "nf.cybar.xyz",
         "nf.dutchrosemedia.com",
         "nf.nationwideadvisory.com",
         "nf1nknlw.mateforevents.com",
@@ -797051,5 +797051,6 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ]
+  ],
+  "version": 1
 }
