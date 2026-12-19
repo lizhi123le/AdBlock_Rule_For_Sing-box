@@ -1,4 +1,5 @@
 {
+  "version": 1,
   "rules": [
     {
       "domain": [
@@ -654785,6 +654786,7 @@
         "paforoner.net.daraz.com",
         "paforosner-alpha.net.daraz.com",
         "pag.net.daraz.com",
+        "pagazqoxgn.de",
         "page-aejp.nagase-foods.com",
         "page-aejp.nagase.co.jp",
         "page-aejp.nagase.com",
@@ -676896,6 +676898,7 @@
         "rubolite.ems-dental.com",
         "rubrikinc.tt.omtrdc.net",
         "rudder-server-prd.arena.im",
+        "rude-movie.com",
         "rudimentarytheoreticalrome.com",
         "rudr-events.joybird.com",
         "ruefll.kahi.co.kr",
@@ -797051,6 +797054,5 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ],
-  "version": 1
+  ]
 }
