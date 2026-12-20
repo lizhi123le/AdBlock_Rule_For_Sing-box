@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-20 22:33:26
+# Generated on: 2026-12-21 02:01:01
 # Generated AdBlock rules
-# Total entries: 797049
+# Total entries: 797050
 
 "0--skitch--0.tt.omtrdc.net",
 "0-0-0-birkart-clws-ifs-globalmn.0-030.net.daraz.com",
@@ -85608,6 +85608,7 @@
 "center.goaserv.com",
 "centermarkplacements.actonservice.com",
 "centerparcsoperating.tt.omtrdc.net",
+"centinelanalytica.com",
 "centionetione.tt.omtrdc.net",
 "centipede.davimug.com",
 "centos-systemd-docker.net.daraz.com",
