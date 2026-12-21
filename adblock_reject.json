@@ -1,5 +1,4 @@
 {
-  "version": 1,
   "rules": [
     {
       "domain": [
@@ -71358,6 +71357,7 @@
         "blast.biomogging.com",
         "blau-subdomain.b.information.blau.de",
         "blauw.actonservice.com",
+        "blazingcdn.link",
         "blbcar10lbcar10tstrap.0-030.net.daraz.com",
         "blcanalisisclinicosstaging.freshmaza.net.daraz.com",
         "blcanalisisclinicosstagingdoitruy.net.daraz.com",
@@ -745876,6 +745876,7 @@
         "track.updates.ugcma.com",
         "track.updates.vyond.com",
         "track.us.comms.pwc.com",
+        "track.usa-memoryhealth.com",
         "track.usagranite.com",
         "track.usasjbtracking.com",
         "track.uscaacademy.com",
@@ -797055,5 +797056,6 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ]
+  ],
+  "version": 1
 }
