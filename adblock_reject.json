@@ -1,5 +1,4 @@
 {
-  "version": 1,
   "rules": [
     {
       "domain": [
@@ -702413,6 +702412,7 @@
         "sql021management.hichannel.hinet.net.daraz.com",
         "sqlserver-auth-resolve.share.ntv.io",
         "sqltesting1.alt-ann.share.ntv.io",
+        "sqm.telemetry.microsoft.com",
         "sqmazf.workamajig.com",
         "sqmtbdof.cocunat.com",
         "sqolwzbx.almainvest.bg",
@@ -797062,5 +797062,6 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ]
+  ],
+  "version": 1
 }
