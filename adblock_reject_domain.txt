@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-22 19:52:19
+# Generated on: 2026-12-23 01:45:32
 # Generated AdBlock rules
-# Total entries: 797058
+# Total entries: 797065
 
 "0--skitch--0.tt.omtrdc.net",
 "0-0-0-birkart-clws-ifs-globalmn.0-030.net.daraz.com",
@@ -542331,6 +542331,7 @@
 "grafana.xhlive.net",
 "grafana.xhlive.org",
 "graffiti-tags.apple.com",
+"grahuzvawo.de",
 "grain.ekvintagewood.com",
 "grain.getfarro.com",
 "gran-hermano.goaserv.com",
@@ -617649,6 +617650,7 @@
 "matomo.21stcenturyskills.eu",
 "matomo.22kf.com",
 "matomo.3dpcs.eu",
+"matomo.5element.by",
 "matomo.5sinnekaffee.de",
 "matomo.77bombaystreet.de",
 "matomo.7creative.eu",
@@ -667880,6 +667882,7 @@
 "px.purplestarchart.com",
 "px.r4restoration.com",
 "px.sharemic.com",
+"px.srvcs.tumblr.com",
 "px.traveladvisory.io",
 "px.ucweb.com",
 "px.wpk.quark.cn",
@@ -675487,6 +675490,7 @@
 "rsb.weonclub.com",
 "rsbvse.puregreen.pl",
 "rsbwfvkv.ilafiukids.com",
+"rsc-ads.vidaahub.com",
 "rsc.lepoint.fr",
 "rsc.notifysrv.com",
 "rsc.sound.ag",
@@ -736573,6 +736577,7 @@
 "tepshared.tep.test.ajo.adobe.com",
 "tepwxt.bonescoffee.com",
 "teqeft.allegromedical.com",
+"ter-jrnl-na.vidaahub.com",
 "teracom.actonservice.com",
 "teraes.hgreg.com",
 "teralog.techhub.co.kr",
@@ -746424,6 +746429,7 @@
 "tracker-csr12.svcgateway.net.daraz.com",
 "tracker-dev75.share.ntv.io",
 "tracker-dot-optimeeze.appspot.com",
+"tracker-ec-force.com",
 "tracker-empresas.ifood.com.br",
 "tracker-example.sercante.com",
 "tracker-graph.cmhprod3.k8s.tt.omtrdc.net",
@@ -746687,6 +746693,7 @@
 "tracking-test-site.net.daraz.com",
 "tracking-training2.net.daraz.com",
 "tracking-uat.veritas.com",
+"tracking-vss.vidaahub.com",
 "tracking-webapp-ns2.twtelecom.net.daraz.com",
 "tracking-widget.fillr.com",
 "tracking-www.yourtourguidetours.com",
