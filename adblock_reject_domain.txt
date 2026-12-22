@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-22 18:54:20
+# Generated on: 2026-12-22 19:52:19
 # Generated AdBlock rules
-# Total entries: 797057
+# Total entries: 797058
 
 "0--skitch--0.tt.omtrdc.net",
 "0-0-0-birkart-clws-ifs-globalmn.0-030.net.daraz.com",
@@ -702417,6 +702417,7 @@
 "sql021management.hichannel.hinet.net.daraz.com",
 "sqlserver-auth-resolve.share.ntv.io",
 "sqltesting1.alt-ann.share.ntv.io",
+"sqm.telemetry.microsoft.com",
 "sqmazf.workamajig.com",
 "sqmtbdof.cocunat.com",
 "sqolwzbx.almainvest.bg",
