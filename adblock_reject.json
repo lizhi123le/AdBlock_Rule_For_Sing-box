@@ -1,5 +1,4 @@
 {
-  "version": 1,
   "rules": [
     {
       "domain": [
@@ -667886,6 +667885,7 @@
         "px.srvcs.tumblr.com",
         "px.traveladvisory.io",
         "px.ucweb.com",
+        "px.washingtonpost.com",
         "px.wpk.quark.cn",
         "px0lroynbavskzb-p.adkoffer.fr",
         "px5oyjij7k7owzha.0-astrologie.net.daraz.com",
@@ -797076,5 +797076,6 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ]
+  ],
+  "version": 1
 }
