@@ -1,4 +1,5 @@
 {
+  "version": 1,
   "rules": [
     {
       "domain": [
@@ -675693,6 +675694,7 @@
         "rt.healthchoices4seniors.com",
         "rt.healthttpure.online",
         "rt.healthvswzkitchen.online",
+        "rt.hwupgrade.it",
         "rt.improvetechlife.com",
         "rt.jbnaturals.com",
         "rt.jizzy.app",
@@ -797074,6 +797076,5 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ],
-  "version": 1
+  ]
 }
