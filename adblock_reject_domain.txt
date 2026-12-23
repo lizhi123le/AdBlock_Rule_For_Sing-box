@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-23 13:35:51
+# Generated on: 2026-12-23 17:16:38
 # Generated AdBlock rules
-# Total entries: 797066
+# Total entries: 797070
 
 "0--skitch--0.tt.omtrdc.net",
 "0-0-0-birkart-clws-ifs-globalmn.0-030.net.daraz.com",
@@ -48125,6 +48125,7 @@
 "adkwai.com",
 "adl.kkguan.com",
 "adl.national-lottery.co.uk",
+"adlbnbntyyvvti.com",
 "adlc-exchange.toast.com",
 "adldigital.tt.omtrdc.net",
 "adleads.com",
@@ -48996,6 +48997,7 @@
 "ads-proxy-aka.prod.bo.canal.canalplustech.pro",
 "ads-resources.waze.com",
 "ads-router-noneu.truecaller.com",
+"ads-sams.roocdn.com",
 "ads-sdk.mattel163.com",
 "ads-sdk.nianticlabs.com",
 "ads-segment-profile-noneu.truecaller.com",
@@ -542185,6 +542187,7 @@
 "gpuijq.mothercare.com.sa",
 "gpukye.holabirdsports.com",
 "gpveq.meuollie.com.br",
+"gpwcfnpuhfx.com",
 "gpzhcc.lapeyre.fr",
 "gq.9vkybcq1n1bxyo2blemzki.cfd",
 "gq2156pawfgbjwq0.authenticate.net.daraz.com",
@@ -650391,6 +650394,7 @@
 "obus-in.dc.heytapmobile.com",
 "obutl.4patriots.com",
 "obvio.vetanatomia.com.br",
+"obviouswait.com",
 "obvvk.diyanu.com",
 "obwyfc.juwelo.fr",
 "obytag.kokiskashop.cz",
