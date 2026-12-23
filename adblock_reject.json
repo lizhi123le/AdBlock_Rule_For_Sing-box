@@ -1,5 +1,4 @@
 {
-  "version": 1,
   "rules": [
     {
       "domain": [
@@ -48121,6 +48120,7 @@
         "adkwai.com",
         "adl.kkguan.com",
         "adl.national-lottery.co.uk",
+        "adlbnbntyyvvti.com",
         "adlc-exchange.toast.com",
         "adldigital.tt.omtrdc.net",
         "adleads.com",
@@ -48992,6 +48992,7 @@
         "ads-proxy-aka.prod.bo.canal.canalplustech.pro",
         "ads-resources.waze.com",
         "ads-router-noneu.truecaller.com",
+        "ads-sams.roocdn.com",
         "ads-sdk.mattel163.com",
         "ads-sdk.nianticlabs.com",
         "ads-segment-profile-noneu.truecaller.com",
@@ -542181,6 +542182,7 @@
         "gpuijq.mothercare.com.sa",
         "gpukye.holabirdsports.com",
         "gpveq.meuollie.com.br",
+        "gpwcfnpuhfx.com",
         "gpzhcc.lapeyre.fr",
         "gq.9vkybcq1n1bxyo2blemzki.cfd",
         "gq2156pawfgbjwq0.authenticate.net.daraz.com",
@@ -650387,6 +650389,7 @@
         "obus-in.dc.heytapmobile.com",
         "obutl.4patriots.com",
         "obvio.vetanatomia.com.br",
+        "obviouswait.com",
         "obvvk.diyanu.com",
         "obwyfc.juwelo.fr",
         "obytag.kokiskashop.cz",
@@ -797071,5 +797074,6 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ]
+  ],
+  "version": 1
 }
