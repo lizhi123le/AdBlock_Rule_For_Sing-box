@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-24 15:57:58
+# Generated on: 2026-12-24 20:52:14
 # Generated AdBlock rules
-# Total entries: 797075
+# Total entries: 797077
 
 "0--skitch--0.tt.omtrdc.net",
 "0-0-0-birkart-clws-ifs-globalmn.0-030.net.daraz.com",
@@ -110618,6 +110618,7 @@
 "d2bi.tt-qe2.omtrdc.net",
 "d2bs5vtcw2lxsv.cloudfront.net",
 "d2c-lp.mobilefirst.digital",
+"d2c.aws.amazon.com",
 "d2c.dr-wack.com",
 "d2c01bd392.c3716cda2f.com",
 "d2c218ad8b014e8a816a42c7c4c693ec.myavlive.com",
@@ -606680,7 +606681,6 @@
 "log.sexfortokens.com",
 "log.sexygirlspics.live",
 "log.shemale.show",
-"log.shortbread.analytics.console.aws.a2z.com",
 "log.shortbread.aws.dev",
 "log.shortbread.console.api.aws",
 "log.shufoo.net",
@@ -654672,6 +654672,7 @@
 "pa.bellewaerde.be",
 "pa.bibliosansfrontieres.be",
 "pa.boskia.org",
+"pa.cdn.uis.awsstatic.com",
 "pa.centrefrance.com",
 "pa.centrefrance.com.cdn.cloudflare.net",
 "pa.cfelicio.com",
@@ -691856,6 +691857,7 @@
 "short.pre.yqb.jp",
 "short.stg.paven.io",
 "short.yqb.jp",
+"shortbread.analytics.console.aws.a2z.com",
 "shortener.np6.com",
 "shortlink.upnotch.com",
 "shovon.zelonii.com",
