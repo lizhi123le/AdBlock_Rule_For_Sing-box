@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-24 13:41:18
+# Generated on: 2026-12-24 15:57:58
 # Generated AdBlock rules
-# Total entries: 797072
+# Total entries: 797075
 
 "0--skitch--0.tt.omtrdc.net",
 "0-0-0-birkart-clws-ifs-globalmn.0-030.net.daraz.com",
@@ -606682,6 +606682,7 @@
 "log.shemale.show",
 "log.shortbread.analytics.console.aws.a2z.com",
 "log.shortbread.aws.dev",
+"log.shortbread.console.api.aws",
 "log.shufoo.net",
 "log.sina.cn",
 "log.smartclearpro.com",
@@ -628270,6 +628271,7 @@
 "monitoring.net.daraz.com",
 "monitoring.paw-wow.de",
 "monitoring.rottne.com",
+"monitoring.senpai.house",
 "monitoring.sexfortokens.com",
 "monitoring.spankbanglive.com",
 "monitoring.strp.chat",
@@ -740656,6 +740658,7 @@
 "tools.rottne.com",
 "tools.runetki.co",
 "tools.sexfortokens.com",
+"tools.shortbread.panorama.console.api.aws",
 "tools.spankbanglive.com",
 "tools.stripchat.ooo",
 "tools.stripchat.porn",
