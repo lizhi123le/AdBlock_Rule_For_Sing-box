@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-29 04:25:31
+# Generated on: 2026-12-29 05:12:23
 # Generated AdBlock rules
-# Total entries: 445797
+# Total entries: 445796
 
 "0--skitch--0.tt.omtrdc.net",
 "0-0-0-birkart-clws-ifs-globalmn.0-030.net.daraz.com",
@@ -50068,7 +50068,6 @@
 "adhfpsu.liti.com.br",
 "adhitzads.com",
 "adhnu.wanderbeauty.com",
-"adhood.com",
 "adhub.porcino-kinoko.workers.dev",
 "adhudg.nec-lavie.jp",
 "adhunter.media",
@@ -121296,6 +121295,7 @@
 "data.perfektmarket.com.pl",
 "data.performanceortho.com",
 "data.perlamachaen.vip",
+"data.permittingnorthlandseamen.info",
 "data.personlca.com",
 "data.petbarn.test.ajo.adobe.com",
 "data.petbox.pl",
@@ -127606,7 +127606,6 @@
 "df.ocasta.com",
 "df.shadcnstudio.com",
 "df.sumly.cy",
-"df.tanx.com",
 "df.thumbtack.com",
 "df.workin.space",
 "df.www.formbackend.com",
@@ -137290,6 +137289,7 @@
 "doradb.tt-qe5.omtrdc.net",
 "doralobalid3.click.s11.sfmc-osl.com",
 "dorangesource.alicdn.com",
+"doremido.com",
 "dorepo-csr41food.autumn.net.daraz.com",
 "dorepositorycar13apispring.net.daraz.com",
 "dorepositorycar13truy.net.daraz.com",
@@ -163560,6 +163560,7 @@
 "flamingo.stacking-club.com",
 "flash-games-4-free.goaserv.com",
 "flash-movie-playerstaging.stagehasani.net.daraz.com",
+"flash.banners-service.info",
 "flash.paramedicflash.com",
 "flash.primoflash.com",
 "flash.sec.intl.miui.com",
@@ -171120,6 +171121,7 @@
 "getapp.marinemax.com",
 "getapp.myhappyforce.com",
 "getapp.priceza.com",
+"getapplicationmy.info",
 "getaquafusion-ss.checkoutera.com",
 "getaway.cybeartrack.com.au",
 "getcertified.certfast.com",
@@ -304346,7 +304348,6 @@
 "p.swipegames.io",
 "p.switchboard.live",
 "p.tackotack.com",
-"p.tanx.com",
 "p.taskfuel.ai",
 "p.tasknito.sk",
 "p.taskray.com",
@@ -351401,6 +351402,7 @@
 "speed.wipersdirect.com.au",
 "speederproshop-ss.checkoutera.com",
 "speedhorse.goaserv.com",
+"speednetwork14.com",
 "speedosausage.goaserv.com",
 "speedtest-zygw8vncsfovient.net.daraz.com",
 "speedtest.emailvision.net.daraz.com",
@@ -380523,7 +380525,6 @@
 "syndication.epcmk.com",
 "syndication.epcmr.com",
 "syndication.exdynsrv.com",
-"syndication.exoclick.com",
 "syndication.jsadapi.com",
 "syndication.link2az.com",
 "syndication.link2nx.com",
@@ -440745,7 +440746,6 @@
 "yleaqv.soopsori.co.kr",
 "yleied.stuhrling.com",
 "ylfqm4t2b9j.1qmhlwziglrh1x4hbr.cyou",
-"yllix.com",
 "ylmqwj.sumikominavi.com",
 "ylog.huya.com",
 "ylog.nimo.tv",
@@ -442240,7 +442240,6 @@
 "zebrateethwhitening-vercomicporno.net.daraz.com",
 "zebza.jamcruise.com",
 "zeddekoodeta.go-static.info",
-"zedo.com",
 "zeeflow.tupimob.com",
 "zeekr.tupimob.com",
 "zefiles.administrador.accountalpha-s3-chef-status-stagingdefaultproduction.tt-stage3.omtrdc.net",
