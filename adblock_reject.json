@@ -1,5 +1,4 @@
 {
-  "version": 1,
   "rules": [
     {
       "domain": [
@@ -51460,6 +51459,7 @@
         "adx-sg-req.bridgeoos.com",
         "adx-tk.rayjump.com",
         "adx.36kr.com",
+        "adx.frumdle.com",
         "adxcel-ec2.com",
         "adxcorp.kr",
         "adxfactory.com",
@@ -57114,6 +57114,7 @@
         "analytics2.airtv.net",
         "analytics2.awsli.com.br",
         "analytics2.craftsportswear.com",
+        "analytics2.truyen-hentai.com",
         "analytics2.tvreport.co.kr",
         "analytics2.wpmudev.com",
         "analytics3.wpmudev.com",
@@ -63929,6 +63930,8 @@
         "auth.porndudecams.com",
         "auth.prod.legacy-cio.share.ntv.io",
         "auth.r-ln-2.net.daraz.com",
+        "auth.rainbet.com",
+        "auth.rbg.gg",
         "auth.rottne.com",
         "auth.schwabbank.com",
         "auth.sexfortokens.com",
@@ -156504,6 +156507,7 @@
         "event.shl.com",
         "event.solus.finance",
         "event.springworks.co.kr",
+        "event.ssp.taxssp.com",
         "event.standardandpoors.com",
         "event.stripchats.global",
         "event.syndigo.cloud",
@@ -172092,6 +172096,7 @@
         "gieluccastaging.stagingtoonjoa.net.daraz.com",
         "gielzkxk.burrata.bg",
         "gierput.net.daraz.com",
+        "gif.mb.softbank.jp",
         "gifcamgenerator.net.daraz.com",
         "gifcamm-mywfmindia.ext.net.daraz.com",
         "giffgaff.rolt7it2lhml5rxa.edge41.testandtarget.omniture.com",
@@ -230046,6 +230051,7 @@
         "kurepository-partner.net.daraz.com",
         "kurgmarketing.net.daraz.com",
         "kurircek.codeplain.ai",
+        "kuronekoyamato.webcas.net",
         "kuropanda2006.goaserv.com",
         "kurumaya-cars.goasrv.com",
         "kurun6.net.daraz.com",
@@ -274581,6 +274587,7 @@
         "metrics.razorkayaks.us",
         "metrics.rbcgam.com",
         "metrics.rbcgma.com",
+        "metrics.rbg.gg",
         "metrics.rbsm.com",
         "metrics.rbxscams.org",
         "metrics.rci.com",
@@ -277003,6 +277010,7 @@
         "ml42.suempresa.com",
         "ml42.webcentral.au",
         "ml5.goaserv.com",
+        "ml7.baitoru.com",
         "mlab-autumnnlab-autumnge-lib-ln-2.net.daraz.com",
         "mlab-fresheggil.plab-fresheggrtner-lab-fresheggssets.net.daraz.com",
         "mlab-localhostl-beta-interaction.net.daraz.com",
@@ -326692,6 +326700,7 @@
         "rtb2-uswest.webithr.com",
         "rtb2.vashoot.com",
         "rtbadzesto.com",
+        "rtbai.com",
         "rtbanalytics.com",
         "rtbbtr.com",
         "rtbdemand.com",
@@ -352699,6 +352708,7 @@
         "srv.barakah.org.uk",
         "srv.bellumera.com",
         "srv.berndwolf.de",
+        "srv.bidgx.com",
         "srv.bjnewlife.org",
         "srv.caixabobdoalemao.com",
         "srv.capsule.audio",
@@ -357778,6 +357788,8 @@
         "ssp.otm-r.com",
         "ssp.qq.com",
         "ssp.semuadisini.xyz",
+        "ssp.taxsdk.com",
+        "ssp.taxsdkgo.com",
         "sspapi-prd.samsungrs.com",
         "sspkbf.ragtag.jp",
         "ssplay.match15.com",
@@ -385956,6 +385968,7 @@
         "taxportal.myavlive.com",
         "taxprocenter.proconnect.go-static.info",
         "taxreturn-dev-py2ap.tt-qe2.omtrdc.net",
+        "taxssp.com",
         "taxweb.co.guilford.goasrv.com",
         "taxwin2.larcier-intersentia.com",
         "tay1951.goaserv.com",
@@ -394208,6 +394221,7 @@
         "track.beyondmenu.com",
         "track.bfitkw.com",
         "track.biaskin.com",
+        "track.bidgx.com",
         "track.bigclicktrakk.com",
         "track.bigteams.com",
         "track.bingoaovivo.net",
@@ -399974,6 +399988,7 @@
         "trk2.autopolicyguys.com",
         "trk2.avalara.com",
         "trk2.informatech.com",
+        "trk2.peatix.com",
         "trk2.pinterest.com",
         "trk8s-prd-cning.r-ln-1.net.daraz.com",
         "trk8s-prd-cningcsr41.net.daraz.com",
@@ -445802,5 +445817,6 @@
         "zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com"
       ]
     }
-  ]
+  ],
+  "version": 1
 }
