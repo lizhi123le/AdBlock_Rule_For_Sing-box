@@ -3,9 +3,9 @@
 # Homepage: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box
 # LICENSE1: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-GPL 3.0
 # LICENSE2: https://github.com/REIJI007/AdBlock_Rule_For_Sing-box/blob/main/LICENSE-CC-BY-NC-SA 4.0
-# Generated on: 2026-12-31 11:06:59
+# Generated on: 2026-12-31 14:22:03
 # Generated AdBlock rules
-# Total entries: 445812
+# Total entries: 445819
 
 "0--skitch--0.tt.omtrdc.net",
 "0-0-0-birkart-clws-ifs-globalmn.0-030.net.daraz.com",
@@ -270109,6 +270109,7 @@
 "matrk.rockymountainpower.net",
 "mats.medivise.de",
 "matsubun.matsubun.com",
+"matt.mercadolibre.com.mx",
 "matt.staging.mp4teluguwap.backpackworldstage.net.daraz.com",
 "mattel.tt.omtrdc.net",
 "mattermost.xmates.com",
@@ -271566,6 +271567,11 @@
 "mekonginmullingar-stagekatmoviehd.net.daraz.com",
 "melanissimo.net.daraz.com",
 "melcher-prescott.actonservice.com",
+"melidata.mercadolibre.com",
+"melidata.mercadopago.com",
+"melidata.mercadopago.com.mx",
+"melidata.mercadoshops.com.mx",
+"melidata.metroscubicos.com.mx",
 "melissarose.omg.adult",
 "mellamanjorge.net.anwalt.de",
 "mellow-habit.com",
@@ -279012,6 +279018,7 @@
 "mssdk.bytedance.com",
 "mssdk.tiktokw.us",
 "mssdk16-normal-us-ttp.capcutapi.us",
+"mssevents.mercadolibre.com.mx",
 "msslib-ht-1.net.daraz.com",
 "msslnsslgement-sslpplicssltion-spring.net.daraz.com",
 "msslvpnil.bsslvpnrcodespsslvpnrtner.net.daraz.com",
